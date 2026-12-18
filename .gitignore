@@ -1,0 +1,26 @@
+# Model checkpoints / weights
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache & builds
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Datasets & local caches 
+data/
+datasets/
+*.zip
+*.tar.gz
+
+# macOS
+.DS_Store
+
+# Environment / secrets
+.env
